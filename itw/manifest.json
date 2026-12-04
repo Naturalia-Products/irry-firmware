@@ -1,0 +1,16 @@
+{
+  "name": "itw",
+  "version": "0.2.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "itw-0.2.0.ota.bin",
+        "md5": "0bc84e62974b091c2de9d64ddb47237b",
+        "sig": "MEUCIFi9wDWGntEiDRFPvdDVil0Eyay2PzPnmKNXOemSMFedAiEApZmZsRj1GTpZzw6lGV8pcegN7wI3RywP5SvOCs2/g0A=",
+        "summary": "Irry 0.2.0",
+        "release_url": "https://github.com/Naturalia-Products/Irry-Products/releases/tag/itw-v0.2.0"
+      }
+    }
+  ]
+}
