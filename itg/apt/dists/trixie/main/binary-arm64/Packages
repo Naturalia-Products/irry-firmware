@@ -18,3 +18,23 @@ Description: Irry Gateway agent
  tunnel and updates of the gateway, with the units that start it, name the
  host at first boot and go back to the previous version when it cannot start.
 
+Package: itg-agent
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 2196
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026f-0), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.7), dash (>= 0.5.12), dpkg (>= 1.22), apt (>= 3.0), unattended-upgrades (>= 2.12), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-agent_1.0.2_arm64.deb
+Size: 636472
+MD5sum: 0046039b94bd4b88fab540ca44eb2e29
+SHA1: ba03b5441514a3951a24ad4eb0a980d5a99d3a23
+SHA256: 0ca5127f1919e7293e4d43aebf95ec2fc1bfb731289127f24cff4f1fe8a80c7f
+SHA512: 111a81bf897022c6dd8addc7970492eb8cc3526cf190b51a7d014d598093be250483b7eddeaec3cc867c8df306430c5b29d26977aa393169c6cd5ce3d5718937
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+
