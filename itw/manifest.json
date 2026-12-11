@@ -1,15 +1,15 @@
 {
   "name": "itw",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "itw-0.2.3.ota.bin",
-        "md5": "b16dc35c90488542898a0b9a2cc68b0a",
-        "sig": "MEUCICo+9ZukA/PUsm8G1nEI5Ml9ykzU+4n5DflWQuCSD8sJAiEA7ZctOVrJkQYODvDGn1dUEqJVa7dCyD2XVK5QabrnQHs=",
-        "summary": "Irry 0.2.3",
-        "release_url": "https://github.com/Naturalia-Products/Irry-Products/releases/tag/itw-v0.2.3"
+        "path": "itw-0.2.4.ota.bin",
+        "md5": "8abadbc2cef6437b82de271e5ae9c176",
+        "sig": "MEQCIAG5oETFIz1vOCDHtW2diaOzyRK3q7ePnCkwVz9R1W5TAiAmseEOtbBXhwbsu0bPmO7NxGYbLqY5XL9qsjXAS0oklw==",
+        "summary": "Irry 0.2.4",
+        "release_url": "https://github.com/Naturalia-Products/Irry-Products/releases/tag/itw-v0.2.4"
       }
     }
   ]
