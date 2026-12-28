@@ -78,3 +78,23 @@ Description: Irry Gateway agent
  tunnel and updates of the gateway, with the units that start it, name the
  host at first boot and go back to the previous version when it cannot start.
 
+Package: itg-agent
+Architecture: arm64
+Version: 2.0.1
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 4008
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026f-0), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.7), dash (>= 0.5.12), dpkg (>= 1.22), kmod (>= 34.2-2), initramfs-tools (>= 0.148.4), apt (>= 3.0), unattended-upgrades (>= 2.12), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.0.1_arm64.deb
+Size: 1317432
+MD5sum: 28fadb0507417e566a02084c59e6e4fa
+SHA1: 27b6de9aad9c654bdbf21ea1b2f329f7dd5bc055
+SHA256: 84a30530441e1d91e730b1bd60ab942cbd8bb0bf9bc81d26ed40205de5802173
+SHA512: 94cf5834cc2fd272c367ae08a8169621124476820e4acc4538d5d572f7eb3d0ee2c39b7a02e159ab84c5557a441d626d46b82b8ad3f05134f0d3f58030bbe277
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+
