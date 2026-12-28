@@ -1,0 +1,16 @@
+{
+  "name": "itwws",
+  "version": "4.0.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "itwws-neuraiot-4.0.0.ota.bin",
+        "md5": "7961875940e59c5aee7f8bb4d9861fdb",
+        "sig": "MEUCIHNSPuQHv10elalNivbziKj501IHFBQ6qxguYup3KmoAAiEAzp9/WSAGO0uC+4IpEpkUDBj2JRvS8yIZKTg6Ip3QN7k=",
+        "summary": "Irry 4.0.0",
+        "release_url": "https://github.com/Naturalia-Products/Irry-Products/releases/tag/itw-v4.0.0"
+      }
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 {
   "name": "it7ws",
-  "version": "3.1.18",
+  "version": "4.0.0",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "it7ws-3.1.18.ota.bin",
-        "md5": "386430ab76830d8a806d1b2787d8b2e5",
-        "sig": "MEYCIQDADoYLYI/HCk9Qsv3a+Pn61BIr5qZomZVFSyLZGtNI6gIhALwKhgfD8bY1DSurcnFXNfF3aniDhNsSloRJ19CcU2mC",
-        "summary": "Irry 3.1.18",
-        "release_url": "https://github.com/Naturalia-Products/Irry-Products/releases/tag/v3.1.18"
+        "path": "it7ws-neuraiot-4.0.0.ota.bin",
+        "md5": "662c7ad6e3f2f273ee91b0d3284be3ee",
+        "sig": "MEQCIETcZMAjmAGbpi3I6b75tg+Q6rcSS/GukG8XUPlVJyB3AiAQvuDgEibPCScvOD2Oy+gdUL8fybwT/0FqMsnp/xpaAw==",
+        "summary": "Irry 4.0.0",
+        "release_url": "https://github.com/Naturalia-Products/Irry-Products/releases/tag/v4.0.0"
       }
     }
   ]
