@@ -175,3 +175,56 @@ Itg-Agent-Notes-It:
  - Il ripristino di fabbrica toglie anche le copie che un'interruzione di corrente poteva lasciare scritte a metà da una versione precedente.
  - La pagina sicura non accetta più i vecchi cifrari (CBC) di TLS 1.2. I browser attuali non li usavano.
 
+Package: itg-agent
+Architecture: arm64
+Version: 2.2.0
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 4836
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026f-0), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.7), dash (>= 0.5.12), dpkg (>= 1.22), kmod (>= 34.2-2), initramfs-tools (>= 0.148.4), apt (>= 3.0), unattended-upgrades (>= 2.12), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.2.0_arm64.deb
+Size: 1550988
+MD5sum: 1dd41b7062dd3b429ccad1bdeb4c9c53
+SHA1: e6d145bc63a6379384b086035c2b8a52e8d77518
+SHA256: eb499e4359c96a4b2fd782a34e534b39b516e44a370f153a49243158d43c0fe1
+SHA512: 1559a060abebabbd2b33626fced2e9b35bcdd4d444f948496e7cdb5d93fff51bde983b8bfd1f9acaa4f9885fdf925cfc5436e661f851b9238de7041625fd7954
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2026-12-30
+Itg-Agent-Notes-En:
+ The two lists of Diagnostics fill while the search runs, and the page uses the whole width of a large display.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.1.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ .
+ **New**
+ - Devices on the network and Wi-Fi networks around: the lines appear as they are found, instead of all at the end. A value still to come is shown as "…".
+ - On a wide window the page takes the whole width: tables grow with it and, from 1600 pixels, cards stand side by side.
+ .
+ **Fixes**
+ - A factory reset also removes the addresses the networks had given to the gateway; the one of a cable still connected is written again.
+ - First setup by Wi-Fi: when the system refuses the chosen network, the cable can no longer confirm the setup in its place.
+ - With the memory full for a moment, the reading of the Starlink dish goes on at its next round instead of stopping the program.
+Itg-Agent-Notes-It:
+ I due elenchi di Diagnostica si riempiono durante la ricerca, e la pagina usa tutta la larghezza di uno schermo grande.
+ .
+ **Prima di aggiornare**
+ - Puoi aggiornare da qualunque versione dalla 1.0.11 in poi. Da una precedente alla 2.1.0 leggi anche le note delle versioni in mezzo.
+ - Impostazioni, rete, utenti e password sono conservati.
+ - La nuova versione è in prova per 5 minuti. Resta se funziona tutto quello che funzionava prima, altrimenti torna da sola la precedente.
+ .
+ **Novità**
+ - Dispositivi in rete e Reti Wi-Fi nei dintorni: le righe compaiono man mano che sono trovate, invece che tutte alla fine. Un valore ancora atteso è mostrato con «…».
+ - In una finestra larga la pagina ne usa tutta la larghezza: le tabelle crescono con lei e, da 1600 pixel, le schede stanno affiancate.
+ .
+ **Correzioni**
+ - Il ripristino di fabbrica toglie anche gli indirizzi che le reti avevano dato al gateway; quello di un cavo ancora collegato viene riscritto.
+ - Prima configurazione via Wi-Fi: se il sistema rifiuta la rete scelta, il cavo non può più confermare la configurazione al suo posto.
+ - Con la memoria piena per un momento, la lettura della parabola Starlink riprende al giro successivo invece di fermare il programma.
+
