@@ -98,3 +98,80 @@ Description: Irry Gateway agent
  tunnel and updates of the gateway, with the units that start it, name the
  host at first boot and go back to the previous version when it cannot start.
 
+Package: itg-agent
+Architecture: arm64
+Version: 2.1.0
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 4772
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026f-0), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.7), dash (>= 0.5.12), dpkg (>= 1.22), kmod (>= 34.2-2), initramfs-tools (>= 0.148.4), apt (>= 3.0), unattended-upgrades (>= 2.12), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.1.0_arm64.deb
+Size: 1540052
+MD5sum: 011c8011b6a8217d0df84b842c7db8e2
+SHA1: 79d06e673261bb347624ecdb9af289630339ed7e
+SHA256: 6eeecd140164cb72ddd059ab5c6f689306be5311da19c565c575189f744f42b7
+SHA512: 72c8ac27e78268a5d4a2e918946e0eb835219593a0e3eeba52fe0ae4250f572a36b048d3e0ff6105682a44cc361454be72d81121a17860e3cf2e130000735105
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2026-12-30
+Itg-Agent-Notes-En:
+ Two searches in Diagnostics, the history of the versions on the page, and corrections to Wi-Fi, updates and reset.
+ .
+ **Before you update**
+ - You can update from 2.0.0, 2.0.1 or directly from 1.0.11. What changes from 1.0.11 is listed under 2.0.0.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ - One new network setting is applied by the update, with no link going down.
+ - With automatic updates, "Install all" no longer installs packages that do not come from Debian or Raspberry Pi.
+ .
+ **New**
+ - Devices on the network (Diagnostics, Network, installer): the devices around the gateway with address, answer time, name, maker and a button to open their page; Home Assistant and OwnTone have their own colour.
+ - Wi-Fi networks around (Diagnostics, Wi-Fi, installer): signal, channel, width, security and maker of each, and a drawing of the channels to choose a free one.
+ - Changelog: a button on the gateway's row in System, Software shows what changed in each version, also in those not installed yet, before you install them.
+ - At night Debian's `stable-updates` are installed too.
+ - In a dialog, Escape closes it and Tab stays inside it.
+ .
+ **Fixes**
+ - A wrong password typed for the Wi-Fi network in use is refused and the good one stays. Before (2.0.0 and 2.0.1) it replaced it, and the gateway could lose that network at its next connection.
+ - A hidden Wi-Fi network typed by hand comes back by itself after a power cut.
+ - A Wi-Fi network is shown as saved only when the system has really taken it; otherwise the page says so and the previous one stays.
+ - A good new version is no longer undone only because Debian's servers are slow after the install. Before, more than five minutes of downloading package lists could bring back the old version, in every published version.
+ - With the cable and the Wi-Fi on the same network, the page keeps answering when one of the two drops; before it could be silent for about 40 seconds.
+ - The operating system row offers only what the night can install; an install asked while a check is running is refused with a message.
+ - A factory reset also empties the technical log of the operating system, at the restart that follows: wait for the restart before cutting the power.
+ - Until the first setup is finished, the page shows nothing of the Starlink dish.
+ - A factory reset also removes the copies a power cut could leave half written by an earlier version.
+ - The secure page no longer accepts the old ciphers (CBC) of TLS 1.2. Current browsers never used them.
+Itg-Agent-Notes-It:
+ Due ricerche in Diagnostica, la cronologia delle versioni sulla pagina e correzioni a Wi-Fi, aggiornamenti e ripristino.
+ .
+ **Prima di aggiornare**
+ - Puoi aggiornare dalla 2.0.0, dalla 2.0.1 o direttamente dalla 1.0.11. Ciò che cambia dalla 1.0.11 è elencato alla 2.0.0.
+ - Impostazioni, rete, utenti e password sono conservati.
+ - La nuova versione è in prova per 5 minuti. Resta se funziona tutto quello che funzionava prima, altrimenti torna da sola la precedente.
+ - L'aggiornamento applica una nuova impostazione di rete, senza far cadere alcun collegamento.
+ - Con gli aggiornamenti automatici, «Installa tutto» non installa più i pacchetti che non vengono da Debian o Raspberry Pi.
+ .
+ **Novità**
+ - Dispositivi in rete (Diagnostica, Rete, installatore): i dispositivi intorno al gateway con indirizzo, tempo di risposta, nome, produttore e un pulsante per aprirne la pagina; Home Assistant e OwnTone hanno un colore loro.
+ - Reti Wi-Fi nei dintorni (Diagnostica, Wi-Fi, installatore): segnale, canale, larghezza, sicurezza e produttore di ciascuna, e il disegno dei canali per sceglierne uno libero.
+ - Cronologia modifiche: un pulsante sulla riga del gateway in Sistema, Software mostra cosa è cambiato in ogni versione, anche in quelle non ancora installate, prima di installarle.
+ - Di notte si installano anche gli aggiornamenti `stable-updates` di Debian.
+ - In una finestra di dialogo, Esc la chiude e Tab resta al suo interno.
+ .
+ **Correzioni**
+ - Una password sbagliata scritta per la rete Wi-Fi in uso è rifiutata e quella buona resta. Prima (2.0.0 e 2.0.1) ne prendeva il posto, e il gateway poteva perdere quella rete al collegamento successivo.
+ - Una rete Wi-Fi nascosta scritta a mano torna da sola dopo un'interruzione di corrente.
+ - Una rete Wi-Fi è data per salvata solo quando il sistema l'ha davvero presa; altrimenti la pagina lo dice e resta la precedente.
+ - Una versione nuova che funziona non viene più annullata solo perché i server di Debian sono lenti dopo l'installazione. Prima, oltre cinque minuti per scaricare gli elenchi dei pacchetti potevano far tornare la vecchia versione, in tutte le versioni pubblicate.
+ - Con il cavo e il Wi-Fi sulla stessa rete, la pagina continua a rispondere quando uno dei due cade; prima poteva tacere per circa 40 secondi.
+ - La riga del sistema operativo offre solo ciò che la notte può installare; un'installazione chiesta mentre è in corso un controllo è rifiutata con un messaggio.
+ - Il ripristino di fabbrica svuota anche il registro tecnico del sistema operativo, al riavvio che segue: aspetta il riavvio prima di togliere la corrente.
+ - Finché la prima configurazione non è finita, la pagina non mostra nulla della parabola Starlink.
+ - Il ripristino di fabbrica toglie anche le copie che un'interruzione di corrente poteva lasciare scritte a metà da una versione precedente.
+ - La pagina sicura non accetta più i vecchi cifrari (CBC) di TLS 1.2. I browser attuali non li usavano.
+
