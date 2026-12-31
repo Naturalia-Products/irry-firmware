@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: resolute
+Components: main
+Date: Thu, 31 Dec 2026 18:58:30 +0000
+Label: Irry Gateway
+Origin: Irry
+Suite: stable
+MD5Sum:
+ 2ae1fe2ff4af392fef5c2e0b5afa649d             3707 main/binary-amd64/Packages
+ 4f4f77ac417bd7e062cb7a130eec3d4b             1937 main/binary-amd64/Packages.gz
+SHA1:
+ 7ccccf6dc7f8f5f19de159664f0d64a96e6ffe21             3707 main/binary-amd64/Packages
+ a660ec668bc8831b0b43c25ae1401a8b7a481c82             1937 main/binary-amd64/Packages.gz
+SHA256:
+ aa4f44c9d659734075d9172b291f5dfc5781b317123e44a052455b6ac0660d61             3707 main/binary-amd64/Packages
+ ee4b426d43d634d84b875d8355f9fa6264179da1b41297299c8a39bc7b8ea578             1937 main/binary-amd64/Packages.gz
+SHA512:
+ bb2ab2eae43caf108fafbb3953ae08393190bee7a56af167ba3491a4e422fa03fd95091d09a90f36100233fb68c878f5a1125ad7ecb884eb5663460517b53167             3707 main/binary-amd64/Packages
+ a5246d833a3f08bf8d48fa475a947a6db3a1d176f7cebbd01d3a9362ce638a866d0a6411b283ab33ba19743bdad08a1c5c3e4e147606ec397b79655885734339             1937 main/binary-amd64/Packages.gz

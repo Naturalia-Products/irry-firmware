@@ -351,3 +351,57 @@ Itg-Agent-Notes-It:
  - Il grafico copre le ore misurate finora, da due fino a 24, quindi riempie la card fin dall'inizio.
 Itg-Agent-Kernel: 6.18.65
 
+Package: itg-agent
+Architecture: arm64
+Version: 2.4.0
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 4976
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026f-0), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.7), dash (>= 0.5.12), dpkg (>= 1.22), kmod (>= 34.2-2), initramfs-tools (>= 0.148.4), apt (>= 3.0), unattended-upgrades (>= 2.12), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.4.0_arm64.deb
+Size: 1587752
+MD5sum: a3fe80b8eb0ecc84bf66678b9cf68eae
+SHA1: d339a5091d9d8cc8dda5aa6b80ef8d2cc9fe0322
+SHA256: 27b19439d19246b918a45aa8c9f167439b020e8ca0cfc54d0ae2221356c800c2
+SHA512: 4a04b6f9cfca82a8d156e179ec39415d09f17b88f1dfbc7b87b994eef883195fcb783da26bd12c8686d8e51fd2df8c243044c1c2f157479c9d3b1853f28a4370
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2026-12-31
+Itg-Agent-Notes-En:
+ Irry Gateway for computers with Ubuntu too; the page comes back by itself after the first setup and after a change of network.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.3.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ .
+ **New**
+ - A package for Ubuntu 26.04 LTS on Intel and AMD computers, from the same channel: it uses the computer's cable, Wi-Fi and Starlink and leaves its system, kernel and name alone. The manual, §4.3, has the installation.
+ .
+ **Changes**
+ - At the end of the first setup the page goes to its secure address by itself.
+ - When the gateway has a new certificate after a change of network, the page says so and loads itself again.
+ - The list of the devices leaves out the networks inside the machine, such as those of containers.
+ - The messages about a system that got stuck and a program that keeps stopping say better what to do.
+Itg-Agent-Notes-It:
+ Irry Gateway anche per i computer con Ubuntu; la pagina torna da sola dopo la prima configurazione e dopo un cambio di rete.
+ .
+ **Prima di aggiornare**
+ - Si può aggiornare da qualsiasi versione dalla 1.0.11 in poi. Da una precedente alla 2.3.0 leggi anche le note delle versioni intermedie.
+ - Impostazioni, rete, utenti e password restano.
+ - La versione nuova è in prova per 5 minuti. Resta se tutto quello che funzionava funziona ancora, altrimenti la precedente torna da sola.
+ .
+ **Novità**
+ - Un pacchetto per Ubuntu 26.04 LTS su computer Intel e AMD, dallo stesso canale: usa cavo, Wi-Fi e Starlink del computer e non ne tocca sistema, kernel e nome. L'installazione è nel manuale, §4.3.
+ .
+ **Modifiche**
+ - Alla fine della prima configurazione la pagina passa da sola all'indirizzo sicuro.
+ - Se dopo un cambio di rete il gateway ha un certificato nuovo, la pagina lo dice e si ricarica da sola.
+ - L'elenco dei dispositivi salta le reti interne della macchina, come quelle dei contenitori.
+ - I messaggi sul blocco del sistema e sul programma che continua a fermarsi dicono meglio che cosa fare.
+Itg-Agent-Kernel: 6.18.65
+

@@ -1,0 +1,53 @@
+Package: itg-agent
+Architecture: amd64
+Version: 2.4.0
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 4992
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026a-0), wireless-regdb (>= 2026.02.04), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.5), dash (>= 0.5.12), dpkg (>= 1.22), apt (>= 3.0), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.4.0_amd64.deb
+Size: 1510436
+MD5sum: 47509b9293177ca19c73b18bcfb87478
+SHA1: e7e48e455974b83a35e347794ce96c6bda608b9c
+SHA256: 50c49f3e37b8052f2a0c0c91cb9b49d58cb0acc6a365cb53fd77580cc8324aa6
+SHA512: 72f23ca51814208ee7b8c1adffb9c3169d8980796d51859a5f251a5938017944d726df09d0f6862485e6e4d32f86176693435f4f1c5f97af4bdc9f56f73f3d11
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2026-12-31
+Itg-Agent-Notes-En:
+ Irry Gateway for computers with Ubuntu too; the page comes back by itself after the first setup and after a change of network.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.3.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ .
+ **New**
+ - A package for Ubuntu 26.04 LTS on Intel and AMD computers, from the same channel: it uses the computer's cable, Wi-Fi and Starlink and leaves its system, kernel and name alone. The manual, §4.3, has the installation.
+ .
+ **Changes**
+ - At the end of the first setup the page goes to its secure address by itself.
+ - When the gateway has a new certificate after a change of network, the page says so and loads itself again.
+ - The list of the devices leaves out the networks inside the machine, such as those of containers.
+ - The messages about a system that got stuck and a program that keeps stopping say better what to do.
+Itg-Agent-Notes-It:
+ Irry Gateway anche per i computer con Ubuntu; la pagina torna da sola dopo la prima configurazione e dopo un cambio di rete.
+ .
+ **Prima di aggiornare**
+ - Si può aggiornare da qualsiasi versione dalla 1.0.11 in poi. Da una precedente alla 2.3.0 leggi anche le note delle versioni intermedie.
+ - Impostazioni, rete, utenti e password restano.
+ - La versione nuova è in prova per 5 minuti. Resta se tutto quello che funzionava funziona ancora, altrimenti la precedente torna da sola.
+ .
+ **Novità**
+ - Un pacchetto per Ubuntu 26.04 LTS su computer Intel e AMD, dallo stesso canale: usa cavo, Wi-Fi e Starlink del computer e non ne tocca sistema, kernel e nome. L'installazione è nel manuale, §4.3.
+ .
+ **Modifiche**
+ - Alla fine della prima configurazione la pagina passa da sola all'indirizzo sicuro.
+ - Se dopo un cambio di rete il gateway ha un certificato nuovo, la pagina lo dice e si ricarica da sola.
+ - L'elenco dei dispositivi salta le reti interne della macchina, come quelle dei contenitori.
+ - I messaggi sul blocco del sistema e sul programma che continua a fermarsi dicono meglio che cosa fare.
+
