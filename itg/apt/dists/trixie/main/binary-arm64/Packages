@@ -305,3 +305,49 @@ Itg-Agent-Notes-It:
  - Indirizzo statico: con un indirizzo statico già salvato, "Applica" inviava "automatico (DHCP)" se non si premeva di nuovo Statico. Ora invia ciò che la scheda mostra.
 Itg-Agent-Kernel: 6.18.65
 
+Package: itg-agent
+Architecture: arm64
+Version: 2.3.1
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 4972
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026f-0), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.7), dash (>= 0.5.12), dpkg (>= 1.22), kmod (>= 34.2-2), initramfs-tools (>= 0.148.4), apt (>= 3.0), unattended-upgrades (>= 2.12), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.3.1_arm64.deb
+Size: 1584064
+MD5sum: 623821e4447209660e29799b60ea4567
+SHA1: b610d0d2bedace76a4131df820910bebe97996ac
+SHA256: 056c4ad1f6258c5ae45ed6f731cd5742203c8b52029ade33ccccb10bd8b90713
+SHA512: 2905a5fcf3ac48016aad64cfec3604121c4ca6c90f4f40151620a76c1a6db4b23c4b6d6b879da23265362d3ff767a7a397e54544a56329af93b775308463917b
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2026-12-31
+Itg-Agent-Notes-En:
+ The history of the Internet connection is kept over a restart.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.3.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ - The history collected by 2.3.0 is not carried over: it starts with this version.
+ .
+ **Changes**
+ - Status > Internet connection: the history is kept when the gateway restarts or is updated. The time it was off is shown as not measured; a power cut may lose the last 15 minutes.
+ - The chart covers the hours measured so far, from two up to 24, so it fills the card from the start.
+Itg-Agent-Notes-It:
+ La storia della connessione a Internet si conserva al riavvio.
+ .
+ **Prima di aggiornare**
+ - Si può aggiornare da qualsiasi versione dalla 1.0.11 in poi. Da una precedente alla 2.3.0 leggi anche le note delle versioni intermedie.
+ - Impostazioni, rete, utenti e password restano.
+ - La versione nuova è in prova per 5 minuti. Resta se tutto quello che funzionava funziona ancora, altrimenti la precedente torna da sola.
+ - La storia raccolta dalla 2.3.0 non passa alla nuova: comincia con questa versione.
+ .
+ **Modifiche**
+ - Stato > Connessione a Internet: la storia si conserva quando il gateway si riavvia o si aggiorna. Il tempo in cui era spento compare come non misurato; un'interruzione di corrente può far perdere gli ultimi 15 minuti.
+ - Il grafico copre le ore misurate finora, da due fino a 24, quindi riempie la card fin dall'inizio.
+Itg-Agent-Kernel: 6.18.65
+
