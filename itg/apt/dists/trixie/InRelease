@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Wed, 30 Dec 2026 12:58:44 +0000
+Date: Thu, 31 Dec 2026 14:03:00 +0000
 Label: Irry Gateway
 Origin: Irry
 Suite: stable
 MD5Sum:
- 7c44759f2c9dbea5787db8eeda7830c6            18095 main/binary-arm64/Packages
- ea0dfe7b5900b34b6f1a86c3020829bd             5478 main/binary-arm64/Packages.gz
+ 3b8517edeedb94daf03f3063783276c0            25615 main/binary-arm64/Packages
+ 57fa7de86f593bb759326a8f6a1601fa             7697 main/binary-arm64/Packages.gz
 SHA1:
- 6372e6fa894f61eff461c0eaff1fed6d385a61fd            18095 main/binary-arm64/Packages
- 569da6f90c2201b72f4619e19514d57ab5028d96             5478 main/binary-arm64/Packages.gz
+ e297f76ef21e9a2c796d529f14381bbe363e2623            25615 main/binary-arm64/Packages
+ b353e1ae0272b40416cabd5740d11941568cc40b             7697 main/binary-arm64/Packages.gz
 SHA256:
- 31f1fcf558e221483d0ecdd5909622ba9ecbd172eb28f08059e11f64ad7470d6            18095 main/binary-arm64/Packages
- 87f2e77611a48293ba7478a336aa24962a281db3aee117b17c1dce2dfd306ea5             5478 main/binary-arm64/Packages.gz
+ 5f82aec1ef8ced0974dbaf73825010ebcab2fc93166d75fcd3f94a8209dbdfa1            25615 main/binary-arm64/Packages
+ f8cb793844ed448ee8acd219244e4d9fe52b221bd89c8a6df58a7e08eb520bc7             7697 main/binary-arm64/Packages.gz
 SHA512:
- dcd6dd3e30137b249832cc6c65488f39520567a38bca2e8d7abf1488570ee3220168344d82c8370b35aee430c7e733fe7efece5d6f3f472f7ee0af8239491c96            18095 main/binary-arm64/Packages
- 26d44d0e7f73287675e075b3411a3806568086ed6d07bee82f9e7ac613567c328d239a537655f8247f9ef0f8383998e9491a055948304fa5cdf48617c0b351ab             5478 main/binary-arm64/Packages.gz
+ aa776972897ff0fa2537381613ae8cfcc5d8e012ea95318cfbaa0f4ecf0c3ee9488a02a18be430bc689791f3efc360dbe05ade6703e06e0077baa4ff85bc9991            25615 main/binary-arm64/Packages
+ 391071a1fe230fed7c4d42d1a92fb4cddfcfa4b85462ecccab490205cbdae26a05904d1824a761c6755d652c5620bb788499f89a9f4e3356377c1c9355554c89             7697 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQRDFVhCQD6fuVR0T1aV5b9knYy5KgUCazUABBsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQleW/ZJ2MuSoJWQD/XXBPpJNGQa0plTLjfAwv
-3vWzSD1YN7yLm0LVSYutKLwBAKCfm9uCkjfyW99WpHpH2OWmao9pKOlPXO5/rtx3
-yNsI
-=DKO7
+iJEEARYKADkWIQRDFVhCQD6fuVR0T1aV5b9knYy5KgUCazZglBsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQleW/ZJ2MuSrm6QEAqkN9ad1VaX7g7LwA1FiM
+3tUGtCKo3NVXXhd+xRYAEL8A/i1YiLKJWeHOvwDOeI0T1KwPevvEkGPRQxMVOcvR
+nugN
+=q9XE
 -----END PGP SIGNATURE-----

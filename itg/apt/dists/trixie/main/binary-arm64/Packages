@@ -228,3 +228,80 @@ Itg-Agent-Notes-It:
  - Prima configurazione via Wi-Fi: se il sistema rifiuta la rete scelta, il cavo non può più confermare la configurazione al suo posto.
  - Con la memoria piena per un momento, la lettura della parabola Starlink riprende al giro successivo invece di fermare il programma.
 
+Package: itg-agent
+Architecture: arm64
+Version: 2.3.0
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 4972
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026f-0), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.7), dash (>= 0.5.12), dpkg (>= 1.22), kmod (>= 34.2-2), initramfs-tools (>= 0.148.4), apt (>= 3.0), unattended-upgrades (>= 2.12), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.3.0_arm64.deb
+Size: 1584468
+MD5sum: 4f22efddf10fdced08addc06e53bd6bb
+SHA1: d15df1188900f583d6cdddadf52711695010e1e5
+SHA256: ea93c302e6aa4e6144056431330dc507d3a549eb090e6ebe97165a37e5c55540
+SHA512: 79bc97842c29350b53b21d504541a32352585dc44ca756171bea4824ad58063dc92feb67dfdf41cfe9ccd7d24cc80d12b90b7efc79f2796eab44d265df3bfdd3
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2026-12-31
+Itg-Agent-Notes-En:
+ The history of the Internet connection, corrections to the list of the devices and to the static address, a shorter update card.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.2.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ - A new kernel comes with the version: at once, with a restart, when you install it; the following night, with a restart, when the version installs by itself.
+ .
+ **New**
+ - Status > Internet connection: how long the Internet takes to answer, now and usually, the outages of the last 24 hours and their chart. It uses the check the gateway already makes, with no more traffic; the history starts again at each restart.
+ - Devices on the network: after the name, in grey, the other names found for the device, at most four; rest the mouse on them to see where each comes from. The filter finds any of them.
+ - System > Software: a compact card with one row each for the gateway software, the operating system and the Cloudflare connector, saying who installs it and when. The kernel and the Wi-Fi driver are under the gateway software, which brings them. "Install" is there only when there is something to install.
+ - A warning and a notification when the standard Wi-Fi driver runs in place of the corrected one; they close when the corrected one is back.
+ - Status: a tile on top opens the diagnostics of that connection, not its settings.
+ - Diagnostics > Network: the IP address beside the MAC of Ethernet and Wi-Fi; the fingerprints of the certificates on one line each, in a card as wide as the page.
+ - Static address: the fields start from the address in use.
+ - Starlink: how the dish was found and through which connection it is reached are in Diagnostics, with the rest of its state.
+ - Diagnostics > Log: on a wide screen the login attempts stand beside the messages, as wide as their rows.
+ - On a wide screen the cards side by side have the same height, and a card alone takes the whole row.
+ .
+ **Fixes**
+ - Devices on the network: an address no longer appears in two rows; one that two devices really answer for is marked on both.
+ - Devices on the network: the maker of a device with a private address is the one the device announces, when it says it, otherwise "Private".
+ - The message of a failed system procedure now says that it is tried again later by itself.
+ - Starlink: the three-day deferral of updates and the power save are now sent to the dish; before, the page always answered "value out of range".
+ - Static address: with a static address already saved, "Apply" sent "automatic (DHCP)" unless Static was pressed again. It now sends what the card shows.
+Itg-Agent-Notes-It:
+ La storia della connessione a Internet, correzioni all'elenco dei dispositivi e all'indirizzo statico, una scheda degli aggiornamenti più compatta.
+ .
+ **Prima di aggiornare**
+ - Si aggiorna da qualsiasi versione dalla 1.0.11 in poi. Da una precedente alla 2.2.0 leggi anche le note delle versioni intermedie.
+ - Impostazioni, rete, utenti e password sono conservati.
+ - La versione nuova è in prova per 5 minuti. Resta se tutto ciò che funzionava prima funziona ancora, altrimenti torna da sola la precedente.
+ - Un nuovo kernel arriva con la versione: subito, con un riavvio, quando la installi tu; la notte seguente, con un riavvio, quando la versione si installa da sola.
+ .
+ **Novità**
+ - Stato > Connessione a Internet: quanto impiega Internet a rispondere, adesso e di solito, le interruzioni delle ultime 24 ore e il loro grafico. Usa il controllo che il gateway fa già, senza altro traffico; la storia riparte a ogni riavvio.
+ - Dispositivi in rete: dopo il nome, in grigio, gli altri nomi trovati per il dispositivo, al massimo quattro; passa il mouse per vedere da dove viene ciascuno. Il filtro li trova tutti.
+ - Sistema > Software: una scheda compatta con una riga ciascuno per il software del gateway, il sistema operativo e il connettore Cloudflare, che dice chi lo installa e quando. Il kernel e il driver Wi-Fi stanno sotto il software del gateway, che li porta. "Installa" c'è solo quando c'è qualcosa da installare.
+ - Un avviso e una notifica quando il driver Wi-Fi di serie è in uso al posto di quello corretto; si chiudono quando torna quello corretto.
+ - Stato: un riquadro in alto apre la diagnostica di quella connessione, non le impostazioni.
+ - Diagnostica > Rete: l'indirizzo IP accanto al MAC di Ethernet e Wi-Fi; le impronte dei certificati su una riga ciascuna, in una scheda a tutta larghezza.
+ - Indirizzo statico: i campi partono dall'indirizzo in uso.
+ - Starlink: come è stata trovata la parabola e da quale connessione si raggiunge stanno in Diagnostica, con il resto del suo stato.
+ - Diagnostica > Registro: su uno schermo largo i tentativi di accesso stanno accanto ai messaggi, larghi quanto le loro righe.
+ - Configurazione: la scheda **Percorso** si chiama ora **Instradamento**.
+ - Su uno schermo largo le schede affiancate hanno la stessa altezza, e una scheda sola prende tutta la riga.
+ .
+ **Correzioni**
+ - Dispositivi in rete: un indirizzo non compare più in due righe; uno a cui rispondono davvero due dispositivi è segnato su entrambe.
+ - Dispositivi in rete: il produttore di un dispositivo con indirizzo privato è quello che il dispositivo annuncia, quando lo dice, altrimenti "Privato".
+ - Il messaggio di una procedura di sistema non riuscita ora dice che viene ritentata più tardi da sola.
+ - Starlink: il rinvio degli aggiornamenti di tre giorni e il risparmio energetico ora sono inviati alla parabola; prima la pagina rispondeva sempre "valore fuori intervallo".
+ - Indirizzo statico: con un indirizzo statico già salvato, "Applica" inviava "automatico (DHCP)" se non si premeva di nuovo Statico. Ora invia ciò che la scheda mostra.
+Itg-Agent-Kernel: 6.18.65
+
