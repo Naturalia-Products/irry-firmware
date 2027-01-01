@@ -94,3 +94,54 @@ Itg-Agent-Notes-It:
  - Alla fine della prima configurazione la pagina aspetta che il gateway sia pronto, poi apre l'accesso all'indirizzo sicuro. Nella 2.4.0 tornava al primo passo e andava ricaricata.
  - Quando il tempo per la prima configurazione è scaduto, la pagina dice anche che cosa riavviare su un computer.
 
+Package: itg-agent
+Architecture: amd64
+Version: 2.4.2
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 5004
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026a-0), wireless-regdb (>= 2026.02.04), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.5), dash (>= 0.5.12), dpkg (>= 1.22), apt (>= 3.0), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.4.2_amd64.deb
+Size: 1512572
+MD5sum: fc2a7dd8fe80cd2b4d44b9281ac6b987
+SHA1: 3d9bb7c8057d087cc809c6834eb1d3fa1399ca8f
+SHA256: 731ae4735ce488244aa3921f23a5a7b059a0127eb8a7756ee9c405cad41be1fe
+SHA512: 66ba891059d98620d017483d2c1c090dc3ec3a352047ded509b8d76c60d269a22a4891f51e8df8b7de7375b9021424a7869b803c475de0e3397959a7aed08f67
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2027-01-01
+Itg-Agent-Notes-En:
+ Corrections: the kernel update, the return to the previous version, Starlink.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.3.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ .
+ **Changes**
+ - A board prepared by hand without the Wi-Fi file of our image gets the new kernel. Before, it installed it, went back and restarted, for two nights at each version.
+ - If the power fails while the gateway returns to the previous version, the return ends also when the faulty version is no longer on the update channel.
+ - In Configuration → Starlink you can write the address of the dish, or leave it empty for the gateway to find it by itself. The field was in the manual but did not appear.
+ - A dish with a description too long for the gateway is explained with a sentence, no longer with the word "many".
+ - A gateway of another brand refuses its own name in passwords, and writes its own name in the system log.
+ - On a computer the system log no longer reports as an error that the LED of our boards is missing.
+Itg-Agent-Notes-It:
+ Correzioni: aggiornamento del kernel, ritorno alla versione precedente, Starlink.
+ .
+ **Prima di aggiornare**
+ - Si può aggiornare da qualsiasi versione dalla 1.0.11 in poi. Da una precedente alla 2.3.0 leggi anche le note delle versioni intermedie.
+ - Impostazioni, rete, utenti e password restano.
+ - La versione nuova è in prova per 5 minuti. Resta se tutto quello che funzionava funziona ancora, altrimenti la precedente torna da sola.
+ .
+ **Modifiche**
+ - Una scheda preparata a mano senza il file del Wi-Fi della nostra immagine riceve il kernel nuovo. Prima lo installava, tornava indietro e si riavviava, per due notti a ogni versione.
+ - Se la corrente manca mentre il gateway torna alla versione precedente, il ritorno si completa anche quando la versione guasta non è più sul canale degli aggiornamenti.
+ - In Configurazione → Starlink si può scrivere l'indirizzo della parabola, o lasciarlo vuoto perché il gateway la cerchi da solo. Il campo era descritto nel manuale ma non compariva.
+ - Una parabola con una descrizione troppo lunga per il gateway è spiegata con una frase, non più con la parola "many".
+ - Un gateway di un altro marchio vieta nelle password il proprio nome e scrive il proprio nome nel registro di sistema.
+ - Su un computer il registro di sistema non segnala più come errore l'assenza del LED delle nostre schede.
+
