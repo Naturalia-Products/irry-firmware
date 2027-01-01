@@ -145,3 +145,52 @@ Itg-Agent-Notes-It:
  - Un gateway di un altro marchio vieta nelle password il proprio nome e scrive il proprio nome nel registro di sistema.
  - Su un computer il registro di sistema non segnala più come errore l'assenza del LED delle nostre schede.
 
+Package: itg-agent
+Architecture: amd64
+Version: 2.5.0
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 5016
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026a-0), wireless-regdb (>= 2026.02.04), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.5), dash (>= 0.5.12), dpkg (>= 1.22), apt (>= 3.0), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.5.0_amd64.deb
+Size: 1514636
+MD5sum: 20c5d5550690108b9afc23b7bf2ef142
+SHA1: 7cf0897e034f0b158cbfd4c2e5be7ac4d369ba2b
+SHA256: db9a2cbe818ff95150f8c405c0a1f80856f1aacf2311a12a1cbc26a1e099e2b4
+SHA512: 8d985e94faeae5c521e7210336dd0beb41bfa4b4d648c8ed30a63bb63fec1f69c0b79c88e52d2e2e34693694f3ddcc8d6f41370f51052143e01990fbdadfb6be
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2027-01-01
+Itg-Agent-Notes-En:
+ A switch to leave the Starlink dish to another gateway.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.3.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept. The gateway goes on reading the dish as before, until you turn the switch off.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ .
+ **Changes**
+ - Configuration → Starlink has the switch **Enable Starlink**. With several gateways on the same network it is enough that one reads the dish: on the others, turn it off. A gateway with the switch off neither looks for the dish nor reads it, and its page looks as if there were no dish.
+ - The switch is part of the backup. A backup made with an earlier version leaves it as it is.
+ - In the first setup the Wi-Fi network the system is already on can be chosen from the list too. Before, its row did not answer and the name had to be typed.
+ - At the end of the first setup the page says that it opens the gateway by itself, and what to do if it does not. Before, it showed only a turning circle and told you to open the gateway yourself.
+ - When the gateway has no network and turns its recovery hotspot on, the Status page says **No connection** and what to do. Before, an internal code stood in place of the sentence.
+Itg-Agent-Notes-It:
+ Un interruttore per lasciare la parabola Starlink a un altro gateway.
+ .
+ **Prima di aggiornare**
+ - Si può aggiornare da qualsiasi versione dalla 1.0.11 in poi. Da una precedente alla 2.3.0 leggi anche le note delle versioni intermedie.
+ - Impostazioni, rete, utenti e password restano. Il gateway continua a leggere la parabola come prima, finché non spegni l'interruttore.
+ - La versione nuova è in prova per 5 minuti. Resta se tutto quello che funzionava funziona ancora, altrimenti la precedente torna da sola.
+ .
+ **Modifiche**
+ - In Configurazione → Starlink c'è l'interruttore **Attiva Starlink**. Con più gateway sulla stessa rete basta che uno legga la parabola: sugli altri spegnilo. Un gateway con l'interruttore spento non cerca e non legge la parabola, e la sua pagina è quella di quando la parabola non c'è.
+ - L'interruttore fa parte del backup. Un backup fatto con una versione precedente lo lascia com'è.
+ - Nella prima configurazione si può scegliere dall'elenco anche la rete Wi-Fi a cui il sistema è già collegato. Prima la sua riga non rispondeva e il nome andava scritto a mano.
+ - Alla fine della prima configurazione la pagina dice che apre il gateway da sola, e cosa fare se non succede. Prima mostrava solo un cerchio che gira e diceva di aprire il gateway a mano.
+ - Quando il gateway non ha rete e accende l’hotspot di recupero, la pagina Stato dice **Nessuna connessione** e cosa fare. Prima al posto della frase c’era un codice interno.
+

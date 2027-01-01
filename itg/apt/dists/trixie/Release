@@ -1,19 +1,19 @@
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Fri, 01 Jan 2027 13:21:12 +0000
+Date: Fri, 01 Jan 2027 18:43:46 +0000
 Label: Irry Gateway
 Origin: Irry
 Suite: stable
 MD5Sum:
- c04554c11017c1c07849fd15f6debe26            39758 main/binary-arm64/Packages
- f23eda9d2c50088f25b34c235d0fea17            10439 main/binary-arm64/Packages.gz
+ f9f6f0cc1561cd5103bfcd621fcf2183            44216 main/binary-arm64/Packages
+ 72de7ff219aa7979eec3598aaddb75b3            11430 main/binary-arm64/Packages.gz
 SHA1:
- 436f88abf86d768709fcaab751436e6d0fea4b59            39758 main/binary-arm64/Packages
- 6c6a5b104d7b75d1946aa3d2f8bb5ea1caeb8a34            10439 main/binary-arm64/Packages.gz
+ 0a1b8629f619b823410f15af025a7c5544eb8578            44216 main/binary-arm64/Packages
+ 0a0b1056c0404bce03557f391ab58c892ad647d8            11430 main/binary-arm64/Packages.gz
 SHA256:
- 95a24edfa96d3ceb9838e7fc2c1533763d276c98841c7250871d314ae149933c            39758 main/binary-arm64/Packages
- c275c90f4da23728abbffc74a437f23aae9557bc0527b60da4d6e6cca6b3f42b            10439 main/binary-arm64/Packages.gz
+ 11f9ef82d1991a33af11d5bdb72bf3802c034a25cce5723626152c9803bcfe1d            44216 main/binary-arm64/Packages
+ 228d9a987ff92e07d601f2b070b53cafaad2a1499e4b8c7577e483123eae1046            11430 main/binary-arm64/Packages.gz
 SHA512:
- 07aee8e788c7758ccb21c2e3e430f7e06508dd619cf109e00f2f3284168589a65b05f061d043291b26c07cff18c291e9ae9f5c1752fb4492c00eea5a9f31ef91            39758 main/binary-arm64/Packages
- b2b2d9bf35f7d6698ecebce7ae2ef3d656dd9650de18233543aa4aaef5b99d8cbba01c2667915929f21af2f5cdc11f2201223f6aeb0daae6cd15a0d4d2a5f746            10439 main/binary-arm64/Packages.gz
+ 12d16e39301d06f401403dfc85610f83d8820196ff2f40face310f84adaa5e2e4af3ad31d1e396d63a5e91062c539cd1804cee86d67244e23bce4a9fee0433b2            44216 main/binary-arm64/Packages
+ 30023024950fd40ac822b953d66db54a17ab886fe4c6ad336d8cd6e1c2520f9e7651df2603cb0d7b348fdab41bfa2bc07a8f8c0a4ab233df570e3d6067c4aae1            11430 main/binary-arm64/Packages.gz
