@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Fri, 01 Jan 2027 18:43:46 +0000
+Date: Sat, 02 Jan 2027 13:43:18 +0000
 Label: Irry Gateway
 Origin: Irry
 Suite: stable
 MD5Sum:
- f9f6f0cc1561cd5103bfcd621fcf2183            44216 main/binary-arm64/Packages
- 72de7ff219aa7979eec3598aaddb75b3            11430 main/binary-arm64/Packages.gz
+ cd9ae076c43cd7722919fabf606998b7            50004 main/binary-arm64/Packages
+ 97fd1ccd190548c94726dd86393bf7c8            12917 main/binary-arm64/Packages.gz
 SHA1:
- 0a1b8629f619b823410f15af025a7c5544eb8578            44216 main/binary-arm64/Packages
- 0a0b1056c0404bce03557f391ab58c892ad647d8            11430 main/binary-arm64/Packages.gz
+ ad81c4b12e65387a52357b4a65d7c162fc62b014            50004 main/binary-arm64/Packages
+ d0811d7b3390e3e75f67db91536b18530301d53a            12917 main/binary-arm64/Packages.gz
 SHA256:
- 11f9ef82d1991a33af11d5bdb72bf3802c034a25cce5723626152c9803bcfe1d            44216 main/binary-arm64/Packages
- 228d9a987ff92e07d601f2b070b53cafaad2a1499e4b8c7577e483123eae1046            11430 main/binary-arm64/Packages.gz
+ 07cb0a012ef79ea1e2448e4ee5edfa8b299f98bc9b45d1fca3830ce66bdac052            50004 main/binary-arm64/Packages
+ 3c823d1a921436b9466804f389e98f79b3b2a74a8b1d34354cb6c32cc8a6e791            12917 main/binary-arm64/Packages.gz
 SHA512:
- 12d16e39301d06f401403dfc85610f83d8820196ff2f40face310f84adaa5e2e4af3ad31d1e396d63a5e91062c539cd1804cee86d67244e23bce4a9fee0433b2            44216 main/binary-arm64/Packages
- 30023024950fd40ac822b953d66db54a17ab886fe4c6ad336d8cd6e1c2520f9e7651df2603cb0d7b348fdab41bfa2bc07a8f8c0a4ab233df570e3d6067c4aae1            11430 main/binary-arm64/Packages.gz
+ 6014fafa5ccb5487d151d4bfe73795a912072c7304b534b1db505a0960a8c0ee44802f62967aed3d9fc88062584292f493430edf402610148b09894749a4505f            50004 main/binary-arm64/Packages
+ d89ceaadabd48b124ea54a1963dbed9df46bb0f253c14e3abd595d2b0b59ebd648ee07b6b995755b4021cd89219e17b2b6ba2dc7d215d532b72b586055804490            12917 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQRDFVhCQD6fuVR0T1aV5b9knYy5KgUCazfz4hsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQleW/ZJ2MuSqlsAD/WS0dUrc+7wZLWuiqN5o/
-BjiClCBLhIa0uCP8Q5dbeqgBAOW9Ltwv5qDAXybX2D1nFt83KAZkxBAioqHOwWE6
-e7MJ
-=VfA/
+iJEEARYKADkWIQRDFVhCQD6fuVR0T1aV5b9knYy5KgUCazj+9hsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQleW/ZJ2MuSpmgQD/QsKOjrveh6vJYrra96hT
+Nj3NjKwrtkG/HjnOC3lfdSIBAOyOsFsMF/RvEEDFJ8c1TXPT7+mYVyuz8VZUrXOm
+0mQE
+=KL52
 -----END PGP SIGNATURE-----

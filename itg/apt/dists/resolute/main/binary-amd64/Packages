@@ -194,3 +194,62 @@ Itg-Agent-Notes-It:
  - Alla fine della prima configurazione la pagina dice che apre il gateway da sola, e cosa fare se non succede. Prima mostrava solo un cerchio che gira e diceva di aprire il gateway a mano.
  - Quando il gateway non ha rete e accende l’hotspot di recupero, la pagina Stato dice **Nessuna connessione** e cosa fare. Prima al posto della frase c’era un codice interno.
 
+Package: itg-agent
+Architecture: amd64
+Version: 2.5.1
+Priority: optional
+Section: net
+Maintainer: Naturalia Products <aldo.curinga@gmail.com>
+Installed-Size: 5048
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 12), network-manager (>= 1.52.1-1), dnsmasq-base (>= 2.91-1), nftables (>= 1.1.3-1), wpasupplicant (>= 2:2.10-24), tzdata (>= 2026a-0), wireless-regdb (>= 2026.02.04), iw (>= 6.9-1), iproute2 (>= 6.15.0-1), iputils-ping (>= 3:20240905-3), avahi-daemon (>= 0.8-16), systemd (>= 257), systemd-timesyncd (>= 257), util-linux (>= 2.41), coreutils (>= 9.5), dash (>= 0.5.12), dpkg (>= 1.22), apt (>= 3.0), libssl3t64 (>= 3.5), cloudflared (>= 2026.11.1), adduser (>= 3.152), curl (>= 8.14), ca-certificates (>= 20250419), gpg (>= 2.4)
+Conflicts: dnsmasq
+Filename: pool/main/i/itg-agent/itg-neuraiot_2.5.1_amd64.deb
+Size: 1526212
+MD5sum: e323d88884c6b64d15aba6b1cba9bd8b
+SHA1: ad097f2e2f17728db606fc603ea67e7754b1daf8
+SHA256: 819684a75e24a020a5cb87ab40a8885ea71650b1fbf44cc87e024be2bec7f168
+SHA512: ad96b6728936777c1890bc88415b41981cf0a9623e910c056968776ff86d3019768310d9f97c793f7be3007f38e5eddb02af4857f8ab8d1cee90ed3424831804
+Description: Irry Gateway agent
+ The local web page and API of the Irry Gateway: network, time, remote access
+ tunnel and updates of the gateway, with the units that start it, name the
+ host at first boot and go back to the previous version when it cannot start.
+Itg-Agent-Date: 2027-01-02
+Itg-Agent-Notes-En:
+ Corrections: changing the address of the gateway, searches that stop halfway, messages after a restart.
+ .
+ **Before you update**
+ - You can update from any version from 1.0.11 on. From one before 2.3.0, read the notes of the versions between too.
+ - Settings, network, users and passwords are kept.
+ - The new version is on trial for 5 minutes. It stays if everything that worked before still works, otherwise the previous one comes back by itself.
+ .
+ **Changes**
+ - A fixed address of the cable asked after a change you had cancelled is really put in use. Before, the page showed it as fixed while the cable went on with the address given by the router, and **Confirm** was answered with "not confirmed".
+ - After **Confirm** the button goes off at once and the card says that the change is confirmed. Before, nothing moved for some seconds.
+ - A new address has up to 2 minutes to reach the router, no longer 30 seconds. So has a new tunnel token to connect, no longer 20 seconds.
+ - A search of the devices or of the Wi-Fi networks that stops before its end leaves the rows it found, and says that the list may be incomplete. Before, it emptied the table.
+ - In the table of the devices, one with more than one page (for example the gateway and a music server on the same computer) has a square with their number: touch it to choose which to open.
+ - With the tunnel down, the Status page no longer says that the gateway has no token or no public name when it has them.
+ - After a restart, the card of the kernel still says that the board is using the system's own Wi-Fi driver, as long as it is so.
+ - **Enable Starlink** is a switch, the first control of the Detection card, and acts as soon as you press it. With the reading off, the page says that it is turned off. Before, it said that the dish does not answer and opened a warning.
+ - On a computer the **Hardware** card shows its make and model, its processor and its memory. Before, its rows were empty.
+ - On Ubuntu the Wi-Fi power saving is really off, as on the boards. It could make the gateway slow to answer.
+Itg-Agent-Notes-It:
+ Correzioni: cambio dell'indirizzo del gateway, ricerche che si fermano a metà, messaggi dopo un riavvio.
+ .
+ **Prima di aggiornare**
+ - Si può aggiornare da qualsiasi versione dalla 1.0.11 in poi. Da una precedente alla 2.3.0 leggi anche le note delle versioni intermedie.
+ - Impostazioni, rete, utenti e password restano.
+ - La versione nuova è in prova per 5 minuti. Resta se tutto quello che funzionava funziona ancora, altrimenti la precedente torna da sola.
+ .
+ **Modifiche**
+ - Un indirizzo statico del cavo, chiesto dopo una modifica che avevi annullato, viene usato davvero. Prima la pagina lo mostrava come statico mentre il cavo continuava con l'indirizzo dato dal router, e **Conferma** rispondeva "non confermata".
+ - Dopo **Conferma** il pulsante si spegne subito e la scheda dice che la modifica è confermata. Prima per qualche secondo non succedeva nulla.
+ - Un indirizzo nuovo ha fino a 2 minuti per raggiungere il router, non più 30 secondi. Lo stesso vale per il collegamento di un nuovo token del tunnel, che prima aveva 20 secondi.
+ - Una ricerca dei dispositivi o delle reti Wi-Fi che si ferma prima della fine lascia le righe trovate e dice che l'elenco può essere incompleto. Prima svuotava la tabella.
+ - Nella tabella dei dispositivi, chi ha più di una pagina (per esempio il gateway e un server musicale sullo stesso computer) ha un quadrato con il loro numero: toccalo per scegliere quale aprire.
+ - Con il tunnel non collegato, la pagina Stato non dice più che mancano il token o il nome pubblico quando ci sono.
+ - Dopo un riavvio, la scheda del kernel dice ancora che la scheda elettronica usa il driver Wi-Fi del sistema, finché è così.
+ - **Attiva Starlink** è un interruttore, il primo comando della scheda Rilevamento, e vale appena lo premi. Con la lettura spenta la pagina dice che è disattivata. Prima diceva che la parabola non risponde e apriva un avviso.
+ - Su un computer la scheda **Hardware** mostra marca e modello, processore e memoria. Prima le sue righe erano vuote.
+ - Su Ubuntu il risparmio energetico del Wi-Fi è davvero spento, come sulle schede. Poteva rendere il gateway lento a rispondere.
+
